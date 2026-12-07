@@ -62,7 +62,7 @@ Practical QA testing of an e-commerce web application, covering Front-End and Ba
 - Functional Testing: Verification of interactive elements and core functionality.
 - Bug Reporting: Documentation of identified UI and functional defects.
 
-📊 **Front-End Checklist & Bug Reports:** [Завантажити .xlsx](./clothica/Clothica_Frontend.xlsx?raw=true)
+📊 **Front-End Checklist & Bug Reports:** [Завантажити .xlsx](./clothica/Clothica_Frontend_QA_Portfolio.xlsx?raw=true) | [👁️ Переглянути в Google Sheets](https://docs.google.com/spreadsheets/d/183cBmIVK56Lc5qUg63IZvGmUjRFc__r5/edit?usp=sharing&ouid=108610375694020017401&rtpof=true&sd=true)
 
 #### ⚙️ Back-End Testing
 - API Testing: GET and POST requests.
@@ -70,7 +70,7 @@ Practical QA testing of an e-commerce web application, covering Front-End and Ba
 - Data Validation: Required fields and input validation.
 - Bug Reporting: Documentation of identified API defects.
 
-📊 **Back-End Checklist & Bug Reports:** [Завантажити .xlsx](./clothica/Clothica_Backend.xlsx?raw=true)
+📊 **Back-End Checklist & Bug Reports:** [Завантажити .xlsx](./clothica/Clothica_Backend_QA_Portfolio.xlsx?raw=true) | [👁️ Переглянути в Google Sheets](https://docs.google.com/spreadsheets/d/1Ggm0x1lhhtMg8qMCy71m5dp09NT4foaq/edit?usp=sharing&ouid=108610375694020017401&rtpof=true&sd=true)
 
 ---
 
