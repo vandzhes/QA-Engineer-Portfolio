@@ -50,6 +50,27 @@ REST API verification including endpoint testing, request/response structure val
 Database verification, data integrity checks, and complex SQL query execution.
 * 📊 **SQL Testing Tasks & Queries:** [Завантажити .xlsx](./sql/SQL.xlsx?raw=true) | [👁️ Переглянути в Google Sheets](https://docs.google.com/spreadsheets/d/1YUx5ijijPT81JuEO9ywbrNkBstarFmPS/edit?usp=sharing&ouid=108610375694020017401&rtpof=true&sd=true)
 
+### 5. Project Clothica 🛍️
+
+Practical QA testing of an e-commerce web application, covering Front-End and Back-End testing, UI verification, API testing, and defect reporting.
+
+**Project:** [Clothica – E-commerce Website](https://project-easyteam-clothica-frontend.vercel.app/)
+
+#### 🎨 Front-End Testing
+- Responsive Design: Mobile, Tablet, and Desktop.
+- UI Testing: Header, Footer, ReviewsList, ProfilePage, navigation, and form validation.
+- Functional Testing: Verification of interactive elements and core functionality.
+- Bug Reporting: Documentation of identified UI and functional defects.
+
+📊 **Front-End Checklist & Bug Reports:** [Завантажити .xlsx](./clothica/Clothica_Frontend.xlsx?raw=true)
+
+#### ⚙️ Back-End Testing
+- API Testing: GET and POST requests.
+- Response Validation: HTTP status codes, response structure, and data types.
+- Data Validation: Required fields and input validation.
+- Bug Reporting: Documentation of identified API defects.
+
+📊 **Back-End Checklist & Bug Reports:** [Завантажити .xlsx](./clothica/Clothica_Backend.xlsx?raw=true)
 ---
 
 ## 📬 Contacts
