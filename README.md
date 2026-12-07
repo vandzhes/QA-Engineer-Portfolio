@@ -71,6 +71,7 @@ Practical QA testing of an e-commerce web application, covering Front-End and Ba
 - Bug Reporting: Documentation of identified API defects.
 
 📊 **Back-End Checklist & Bug Reports:** [Завантажити .xlsx](./clothica/Clothica_Backend.xlsx?raw=true)
+
 ---
 
 ## 📬 Contacts
